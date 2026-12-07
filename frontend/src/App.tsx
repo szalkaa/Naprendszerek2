@@ -14,7 +14,7 @@ function App() {
   return (
     <>
       <header>
-            <NavLink className="nav-link active" to="/" >Kezdőoldal</NavLink>        
+            <NavLink className="nav-link" to="/" >Kezdőoldal</NavLink>        
                       
             <NavLink className="nav-link" to="/">A naprendszer égitestjei</NavLink>             
                                   
