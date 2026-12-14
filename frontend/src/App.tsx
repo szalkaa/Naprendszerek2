@@ -14,13 +14,13 @@ function App() {
   return (
     <>
       <header>
-            <NavLink className="nav-link" to="/" >Kezdőoldal</NavLink>        
+           <NavLink className="nav-link" to="/" >Kezdőoldal</NavLink>        
                       
             <NavLink className="nav-link" to="/">A naprendszer égitestjei</NavLink>             
                                   
             <NavLink className="nav-link" to="/">Új égitest feltöltése</NavLink>             
                             
-            <NavLink className="nav-link" to="/">Égitest törlése</NavLink>                         
+            <NavLink className="nav-link" to="/">Égitest törlése</NavLink>                        
       </header>  
 
       <main>

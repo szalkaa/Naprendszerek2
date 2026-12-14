@@ -8,7 +8,7 @@ return (
         </div>
 
         <div className="hero-bottom-actions">
-            <NavLink to="/toles" className="space-btn">
+            <NavLink to="/torles" className="space-btn">
             Égites törlése
             </NavLink>
             <NavLink to="/uj*egitest" className="space-btn">
